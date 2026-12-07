@@ -1,0 +1,38 @@
+ScreenMapTool v0.0.1
+====================
+
+安卓画面采集与按键映射工具。
+
+快速开始
+--------
+1. 解压完整包到普通本地目录。
+2. 手机开启 USB 调试，连接电脑，允许调试授权。
+3. 运行 ScreenMapTool.exe。
+4. 选择设备，点击“连接设备”。
+5. 点击“编辑映射”或按 F7，在画面上点击空白添加映射。
+6. 打开“映射运行”或按 F9 启用映射。
+
+快捷键
+------
+F9  开关映射
+F7  开关映射编辑
+
+目录说明
+--------
+ScreenMapTool.exe                  启动器
+runtime\app\ScreenMapTool_core.exe 主程序
+runtime\bin\                       Qt / FFmpeg 运行库
+runtime\adb\                       adb 与 USB 驱动 DLL
+runtime\scrcpy\                    scrcpy-server
+runtime\scrcpy-client\             scrcpy 客户端
+platforms\ styles\ imageformats\   Qt 插件
+data\                              首次运行后生成
+
+卸载
+----
+直接删除整个文件夹即可。所有配置都在 data 目录内，不写注册表。
+
+需要管理员权限吗？
+------------------
+不是必须。普通权限即可运行；如果 adb 或全局钩子被安全软件拦截，
+可以右键“以管理员身份运行”。
